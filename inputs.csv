@@ -1,0 +1,27 @@
+parameter,value,unit,source
+cohort_size,1000,patients,Hypothetical cohort (illustrative model)
+start_age,55,years,Illustrative assumption
+cycle_length,1,year,Annual cycles
+n_cycles,30,cycles,30-year horizon (to age 85)
+discount_rate,0.03,annual,Indian reference case (Prinja et al.) - 3% for costs and QALYs
+wtp_threshold,2182,USD,1x GDP per capita India 2021-22 (INR 171498)
+# --- Transition probabilities (annual) ---
+p_well_sick_standard,0.05,per year,Illustrative disease incidence under standard care
+p_well_sick_new,0.04,per year,Illustrative: new treatment reduces incidence by 20%
+p_sick_sicker_standard,0.15,per year,Illustrative progression under standard care
+p_sick_sicker_new,0.10,per year,Illustrative: new treatment slows progression
+p_sick_death,0.04,per year,Illustrative age-independent excess mortality (sick)
+p_sicker_death,0.10,per year,Illustrative excess mortality (sicker)
+background_mortality,0.012,per year,Illustrative age-55 background mortality (SRS life tables)
+# --- Utilities (QALY weights) ---
+utility_well,0.95,utility,Illustrative EQ-5D value
+utility_sick,0.70,utility,Illustrative EQ-5D value
+utility_sicker,0.45,utility,Illustrative EQ-5D value
+utility_dead,0.0,utility,By definition
+# --- Annual costs (US$) ---
+cost_well_standard,50,USD,Illustrative annual monitoring cost
+cost_well_new,300,USD,Illustrative: new treatment adds drug cost
+cost_sick_standard,500,USD,Illustrative annual disease management cost
+cost_sick_new,400,USD,Illustrative: new treatment reduces management cost
+cost_sicker,2000,USD,Illustrative annual cost of advanced disease
+cost_dead,0,USD,No cost after death
