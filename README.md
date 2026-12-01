@@ -1,6 +1,6 @@
-# Hi, I'm Shreya Narayan 👋
+# MARKOV MODEL 
 
-**Health Economics | Educator | Udaipur, India**
+**Health Economics | Educator | India**
 
 I build and apply health economic models to inform health policy decisions
 in India - with a focus on cost-effectiveness analysis, budget impact
@@ -32,10 +32,6 @@ PSA (in progress) · ISPOR/CHEERS reporting standards
 - 📖 Studying the ISPOR-SMDM modeling task force best practices
 - ✍️ Writing up my smoking cessation study
 
-## 📫 Connect
-- ORCID: [add ORCID iD]
-- LinkedIn: [add link]
-- Email: [add email]
 
 ---
 *All model code is open source - reproduce, critique, and build on it.*
