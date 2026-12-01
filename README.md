@@ -57,7 +57,7 @@ Well ──> Sick ──> Sicker ──> Dead (absorbing)
 At the WTP threshold of US$2,182/QALY, the new treatment is
 **cost-effective**: it costs about US$1,803 per additional QALY gained.
 
-![Cohort trace showing proportion of cohort in each health state over 30 cycles for standard care and new treatment](figures/cohort_trace.png)
+![Cohort trace showing proportion of cohort in each health state over 30 cycles for standard care and new treatment][README.md](https://github.com/shreyanarayan206-netizen/markov-model-tutorial/blob/main/README.md)
 
 The cohort traces show the new treatment shifting the cohort away from the
 Sicker and Dead states over time.
