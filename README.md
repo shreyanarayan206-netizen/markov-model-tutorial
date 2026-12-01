@@ -1,4 +1,4 @@
-# Markov Cohort Model for Cost-Effectiveness Analysis (Tutorial)
+# Markov Cohort Model for Cost-Effectiveness Analysis
 
 ## Overview
 This repository contains an original, educational **Markov cohort model**
@@ -113,4 +113,4 @@ python code/markov_model.py
 4. HealthEconomics.wiki: Markov Model, half-cycle correction, discounting
 
 ## Contact
-Shreya Narayan - [add email / ORCID]
+Shreya Narayan 
